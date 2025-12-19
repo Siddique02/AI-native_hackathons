@@ -44,7 +44,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/Siddique02',
+            'https://github.com/Siddique02/humanoid-robotics-book',
         },
         blog: false, // Disable blog for textbook
         theme: {
@@ -79,7 +79,7 @@ const config = {
             label: 'Textbook',
           },
           {
-            href: 'https://github.com/Siddique02',
+            href: 'https://github.com/Siddique02/humanoid-robotics-book',
             label: 'GitHub',
             position: 'right',
           },
@@ -115,11 +115,11 @@ const config = {
             items: [
               {
                 label: 'GitHub',
-                href: 'https://github.com/Siddique02',
+                href: 'https://github.com/Siddique02/humanoid-robotics-book',
               },
               {
                 label: 'Project Constitution',
-                href: 'https://github.com/Siddique02',
+                href: 'https://github.com/Siddique02/humanoid-robotics-book',
               },
             ],
           },
