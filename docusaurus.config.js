@@ -44,7 +44,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/ameen-alam/Physical-AI-Humanoid-Robotics-Textbook/tree/main/',
+            'https://github.com/Siddique02',
         },
         blog: false, // Disable blog for textbook
         theme: {
@@ -79,7 +79,7 @@ const config = {
             label: 'Textbook',
           },
           {
-            href: 'https://github.com/ameen-alam/Physical-AI-Humanoid-Robotics-Textbook',
+            href: 'https://github.com/Siddique02',
             label: 'GitHub',
             position: 'right',
           },
@@ -115,11 +115,11 @@ const config = {
             items: [
               {
                 label: 'GitHub',
-                href: 'https://github.com/ameen-alam/Physical-AI-Humanoid-Robotics-Textbook',
+                href: 'https://github.com/Siddique02',
               },
               {
                 label: 'Project Constitution',
-                href: 'https://github.com/ameen-alam/Physical-AI-Humanoid-Robotics-Textbook/blob/main/.specify/memory/constitution.md',
+                href: 'https://github.com/Siddique02',
               },
             ],
           },
